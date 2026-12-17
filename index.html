@@ -1,0 +1,190 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Copy Corner | Xerox Shop in Chennai</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+
+    <nav class="navbar">
+
+        <!-- Logo -->
+
+        <a href="#" class="brand">
+            <img src="logo.png"
+                 alt="Copy Corner - Print, Copy and Scan">
+        </a>
+
+        <!-- Mobile Menu Button -->
+
+        <button class="menu-icon"
+                id="menuToggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false">
+            ☰
+        </button>
+
+        <!-- Navigation Links -->
+
+        <ul class="nav-links" id="navLinks">
+
+            <li><a href="#home">Home</a></li>
+
+            <li><a href="#services">Services</a></li>
+
+            <li><a href="#about">About</a></li>
+
+            <li><a href="#areas">Areas</a></li>
+
+            <li><a href="#pricing">Pricing</a></li>
+
+            <li><a href="#faq">FAQ</a></li>
+
+            <li>
+                <a href="#contact" class="contact-btn">
+                    Contact Us
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+<!-- Hero Section -->
+
+<section class="hero" id="home">
+
+    <!-- Left Content -->
+
+    <div class="hero-content">
+
+        <span class="hero-tag">
+            PRINT • COPY • SCAN
+        </span>
+
+        <h1>
+            Xerox Shop in Chennai –
+            <span>Photocopying, Printing, Binding & More</span>
+        </h1>
+
+        <p class="hero-description">
+            Looking for a reliable Xerox shop in Chennai?
+            Copy Corner offers quality photocopying, colour printing,
+            document scanning, spiral binding and lamination services
+            for students, professionals and businesses.
+        </p>
+
+        <div class="hero-features">
+            <span>✓ Black & White Xerox</span>
+            <span>✓ Colour Printing</span>
+            <span>✓ Spiral Binding</span>
+            <span>✓ Document Scanning</span>
+        </div>
+
+        <div class="hero-buttons">
+            <a href="#contact" class="hero-btn">
+                Get a Quick Quote
+            </a>
+
+            <a href="#services" class="secondary-btn">
+                Explore Services →
+            </a>
+        </div>
+
+    </div>
+
+
+    <!-- Right Enquiry Form -->
+
+    <div class="hero-form-container" id="contact">
+
+        <div class="form-heading">
+            <span>QUICK ENQUIRY</span>
+
+            <h2>Need Printing Services?</h2>
+
+            <p>Send us your requirements. We'll help you with your printing needs.</p>
+        </div>
+
+        <form id="enquiryForm">
+
+            <div class="form-group">
+                <label for="customerName">Your Name</label>
+
+                <input
+                    type="text"
+                    id="customerName"
+                    placeholder="Enter your name"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+
+                <input
+                    type="tel"
+                    id="phone"
+                    placeholder="Enter your phone number"
+                    pattern="[0-9]{10}"
+                    maxlength="10"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="service">Select Service</label>
+
+                <select id="service" required>
+                    <option value="">Choose a service</option>
+                    <option value="Xerox and Photocopying">Xerox & Photocopying</option>
+                    <option value="Colour Printing">Colour Printing</option>
+                    <option value="Black and White Printing">Black & White Printing</option>
+                    <option value="Spiral Binding">Spiral Binding</option>
+                    <option value="Lamination">Lamination</option>
+                    <option value="Document Scanning">Document Scanning</option>
+                    <option value="Bulk Printing">Bulk Printing</option>
+                    <option value="Other Services">Other Services</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Your Requirements</label>
+
+                <textarea
+                    id="message"
+                    rows="3"
+                    placeholder="Tell us what you need..."
+                ></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">
+                Send Enquiry →
+            </button>
+
+            <p class="form-note">
+                We are happy to assist with your printing requirements.
+            </p>
+
+            <p id="formStatus" class="form-status" aria-live="polite"></p>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
